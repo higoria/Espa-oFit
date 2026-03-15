@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Espaço Fit Academia – A única 24 horas da cidade</title>
+  <meta name="description" content="Espaço Fit Academia – A única academia 24 horas da cidade. Planos acessíveis, aulas coletivas e estrutura completa. Venha transformar seu corpo!" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,400;0,700;0,900;1,900&family=Barlow:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav__logo">
+      <span class="logo-text">ESPAÇO<span class="green">FIT</span></span>
+    </div>
+    <ul class="nav__links">
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#aulas">Aulas</a></li>
+      <li><a href="#planos">Planos</a></li>
+      <li><a href="#depoimentos">Depoimentos</a></li>
+      <li><a href="https://wa.me/5500000000000?text=Olá!%20Tenho%20interesse%20em%20conhecer%20a%20Espaço%20Fit!" target="_blank" class="btn btn--nav">Fale Conosco</a></li>
+    </ul>
+    <button class="nav__hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="hero__bg">
+      <img src="hero.png" alt="Academia Espaço Fit" class="hero__img" />
+      <div class="hero__overlay"></div>
+    </div>
+    <div class="hero__content">
+      <div class="hero__badge">
+        <span class="badge-dot"></span>
+        A ÚNICA 24 HORAS DA CIDADE
+      </div>
+      <h1 class="hero__title">
+        TRANSFORME<br/>
+        SEU <span class="green stroke">CORPO.</span><br/>
+        MUDE SUA<br/>
+        <span class="green">VIDA.</span>
+      </h1>
+      <p class="hero__sub">Estrutura completa, aulas coletivas e sem horário pra te parar.</p>
+      <div class="hero__ctas">
+        <a href="https://wa.me/5500000000000?text=Quero%20conhecer%20os%20planos%20da%20Espa%C3%A7o%20Fit!" target="_blank" class="btn btn--primary">
+          QUERO COMEÇAR
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.116 1.523 5.847L.057 23.6a.5.5 0 00.611.611l5.799-1.48A11.945 11.945 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22a9.95 9.95 0 01-5.084-1.395l-.364-.218-3.768.96.991-3.703-.239-.381A9.944 9.944 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+        </a>
+        <a href="#planos" class="btn btn--ghost">VER PLANOS</a>
+      </div>
+    </div>
+    <div class="hero__stats">
+      <div class="stat">
+        <span class="stat__num">24<span class="green">H</span></span>
+        <span class="stat__label">Aberto</span>
+      </div>
+      <div class="stat__divider"></div>
+      <div class="stat">
+        <span class="stat__num">8<span class="green">+</span></span>
+        <span class="stat__label">Modalidades</span>
+      </div>
+      <div class="stat__divider"></div>
+      <div class="stat">
+        <span class="stat__num">R$<span class="green">60</span></span>
+        <span class="stat__label">Menor preço/mês</span>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span>SCROLL</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section class="sobre" id="sobre">
+    <div class="container">
+      <div class="sobre__grid">
+        <div class="sobre__content">
+          <span class="label">SOBRE A ACADEMIA</span>
+          <h2 class="section-title">A ACADEMIA QUE <span class="green">NÃO PARA.</span></h2>
+          <p class="sobre__text">A <strong>Espaço Fit</strong> é a única academia 24 horas da cidade. Combinamos estrutura de ponta, equipe especializada e um ambiente que te motiva a dar o seu máximo — seja às 6h da manhã ou meia-noite.</p>
+          <p class="sobre__text">Com aulas coletivas diversificadas e planos que cabem no bolso, não há mais desculpas. Seu horário, suas regras.</p>
+          <div class="sobre__features">
+            <div class="feature">
+              <div class="feature__icon">⏰</div>
+              <div>
+                <strong>Aberto 24 Horas</strong>
+                <span>Unique na cidade</span>
+              </div>
+            </div>
+            <div class="feature">
+              <div class="feature__icon">💪</div>
+              <div>
+                <strong>Equipamentos Modernos</strong>
+                <span>Estrutura completa</span>
+              </div>
+            </div>
+            <div class="feature">
+              <div class="feature__icon">🏃</div>
+              <div>
+                <strong>Aulas Coletivas</strong>
+                <span>8+ modalidades</span>
+              </div>
+            </div>
+            <div class="feature">
+              <div class="feature__icon">👥</div>
+              <div>
+                <strong>Professores Qualificados</strong>
+                <span>Time dedicado</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="sobre__visual">
+          <div class="sobre__img-wrap">
+            <img src="classes.png" alt="Aulas coletivas Espaço Fit" />
+            <div class="sobre__badge-float">
+              <span class="badge-big">24H</span>
+              <span>Sempre aberto pra você</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AULAS COLETIVAS -->
+  <section class="aulas" id="aulas">
+    <div class="aulas__bg-text">FITNESS</div>
+    <div class="container">
+      <div class="section-header">
+        <span class="label">MODALIDADES</span>
+        <h2 class="section-title">AULAS <span class="green">COLETIVAS</span></h2>
+        <p class="section-sub">Escolha a modalidade que mais combina com você. Temos opções para todos os níveis e objetivos.</p>
+      </div>
+
+      <div class="aulas__grid">
+        <div class="aula-card" data-delay="0">
+          <div class="aula-card__icon">🧘</div>
+          <h3>Alongamento</h3>
+          <p>Mobilidade, flexibilidade e prevenção de lesões para todos os níveis.</p>
+          <span class="aula-card__tag">Seg 07:00h</span>
+        </div>
+        <div class="aula-card" data-delay="1">
+          <div class="aula-card__icon">🚴</div>
+          <h3>Spinning</h3>
+          <p>Pedal intenso com música alta e ritmo que faz o suor escorrer.</p>
+          <span class="aula-card__tag">Diário</span>
+        </div>
+        <div class="aula-card" data-delay="2">
+          <div class="aula-card__icon">🔥</div>
+          <h3>Abdominal</h3>
+          <p>Foco total no core para um abdômen definido e postura perfeita.</p>
+          <span class="aula-card__tag">Qua 07:00h</span>
+        </div>
+        <div class="aula-card" data-delay="3">
+          <div class="aula-card__icon">🍑</div>
+          <h3>GAP</h3>
+          <p>Glúteo, Abdômen e Perna — a queridinha das alunas.</p>
+          <span class="aula-card__tag">Sex 07:00h</span>
+        </div>
+        <div class="aula-card" data-delay="4">
+          <div class="aula-card__icon">🏃</div>
+          <h3>Corrida de Rua</h3>
+          <p>Prepare seu fôlego e condicionamento com treinos de corrida guiados.</p>
+          <span class="aula-card__tag">Sáb 17:00h</span>
+        </div>
+        <div class="aula-card" data-delay="5">
+          <div class="aula-card__icon">⚡</div>
+          <h3>Funcional</h3>
+          <p>Treino em circuito com exercícios funcionais de alta intensidade.</p>
+          <span class="aula-card__tag">Seg/Qua 19:00h</span>
+        </div>
+        <div class="aula-card" data-delay="6">
+          <div class="aula-card__icon">🦘</div>
+          <h3>Jump</h3>
+          <p>Queima calorias de forma divertida na cama elástica com música animada.</p>
+          <span class="aula-card__tag">Ter/Sex 18:30h</span>
+        </div>
+        <div class="aula-card" data-delay="7">
+          <div class="aula-card__icon">🎵</div>
+          <h3>Ritmos</h3>
+          <p>Dance enquanto se exercita — aula de ritmos com coreografias contagiantes.</p>
+          <span class="aula-card__tag">Qui 19:30h</span>
+        </div>
+      </div>
+
+      <!-- HORÁRIOS TABLE -->
+      <div class="schedule">
+        <h3 class="schedule__title">GRADE DE <span class="green">HORÁRIOS</span></h3>
+        <div class="schedule__tabs">
+          <button class="tab active" data-tab="manha">☀️ Manhã</button>
+          <button class="tab" data-tab="tarde">🌤️ Tarde</button>
+          <button class="tab" data-tab="noite">🌙 Noite</button>
+        </div>
+
+        <div class="schedule__table-wrap">
+          <table class="schedule__table" id="tab-manha">
+            <thead>
+              <tr>
+                <th>Segunda</th><th>Terça</th><th>Quarta</th><th>Quinta</th><th>Sexta</th><th>Dom</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="time">07:00h</span><span class="class-name">Alongamento</span></td>
+                <td><span class="time">05:00h</span><span class="class-name">Spinning</span></td>
+                <td><span class="time">07:00h</span><span class="class-name">Abdominal</span></td>
+                <td><span class="time">05:00h</span><span class="class-name">Spinning</span></td>
+                <td><span class="time">07:00h</span><span class="class-name">GAP</span></td>
+                <td><span class="time">09:00h</span><span class="class-name">Spinning</span></td>
+              </tr>
+              <tr>
+                <td>—</td>
+                <td><span class="time">07:00h</span><span class="class-name">Spinning</span></td>
+                <td>—</td>
+                <td><span class="time">07:00h</span><span class="class-name">Spinning</span></td>
+                <td>—</td>
+                <td>—</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <table class="schedule__table hidden" id="tab-tarde">
+            <thead>
+              <tr>
+                <th>Segunda</th><th>Quarta</th><th>Quinta</th><th>Sábado</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="time">17:00h</span><span class="class-name">Spinning</span></td>
+                <td><span class="time">17:00h</span><span class="class-name">Spinning</span></td>
+                <td><span class="time">18:30h</span><span class="class-name">GAP</span></td>
+                <td><span class="time">17:00h</span><span class="class-name">Corrida de Rua</span></td>
+              </tr>
+            </tbody>
+          </table>
+
+          <table class="schedule__table hidden" id="tab-noite">
+            <thead>
+              <tr>
+                <th>Segunda</th><th>Terça</th><th>Quarta</th><th>Quinta</th><th>Sexta</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="time">19:00h</span><span class="class-name">Funcional</span></td>
+                <td><span class="time">18:30h</span><span class="class-name">Jump</span></td>
+                <td><span class="time">19:00h</span><span class="class-name">Funcional</span></td>
+                <td><span class="time">19:30h</span><span class="class-name">Ritmos</span></td>
+                <td><span class="time">18:30h</span><span class="class-name">Jump</span></td>
+              </tr>
+              <tr>
+                <td><span class="time">20:30h</span><span class="class-name">Spinning</span></td>
+                <td><span class="time">19:30h</span><span class="class-name">Ritmos</span></td>
+                <td><span class="time">20:30h</span><span class="class-name">Spinning</span></td>
+                <td>—</td>
+                <td>—</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="schedule__info">
+          <div class="info-badge">
+            <span>🗓️</span>
+            <p><strong>Segunda a Sábado:</strong> 05:00 até 20:00</p>
+          </div>
+          <div class="info-badge">
+            <span>🗓️</span>
+            <p><strong>Domingo:</strong> 08:00 às 20:00</p>
+          </div>
+          <div class="info-badge green-badge">
+            <span>⏰</span>
+            <p><strong>Academia:</strong> Aberta 24 horas!</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLANOS -->
+  <section class="planos" id="planos">
+    <div class="container">
+      <div class="section-header">
+        <span class="label">PLANOS E PREÇOS</span>
+        <h2 class="section-title">INVISTA NO SEU <span class="green">MELHOR EU</span></h2>
+        <p class="section-sub">Planos acessíveis e sem burocracia. Comece hoje mesmo.</p>
+      </div>
+
+      <div class="planos__grid">
+        <!-- Plano Mensal -->
+        <div class="plano-card">
+          <div class="plano-card__header">
+            <span class="plano-tag">MENSAL</span>
+            <h3 class="plano-nome">Plano Flex</h3>
+            <div class="plano-preco">
+              <span class="plano-moeda">R$</span>
+              <span class="plano-valor">80</span>
+              <span class="plano-periodo">/mês</span>
+            </div>
+            <p class="plano-sub">Renove quando quiser, sem compromisso.</p>
+          </div>
+          <ul class="plano-features">
+            <li>✅ Acesso 24 horas</li>
+            <li>✅ Área de musculação completa</li>
+            <li>✅ Aulas coletivas inclusas</li>
+            <li>✅ Vestiário e armários</li>
+            <li>✅ Professores qualificados</li>
+            <li>✅ Sem taxa de matrícula</li>
+          </ul>
+          <a href="https://wa.me/5500000000000?text=Quero%20o%20Plano%20Mensal%20de%20R%2480%20na%20Espa%C3%A7o%20Fit!" target="_blank" class="btn btn--plano">
+            QUERO ESSE PLANO
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.116 1.523 5.847L.057 23.6a.5.5 0 00.611.611l5.799-1.48A11.945 11.945 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22a9.95 9.95 0 01-5.084-1.395l-.364-.218-3.768.96.991-3.703-.239-.381A9.944 9.944 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+          </a>
+        </div>
+
+        <!-- Plano Semestral - DESTAQUE -->
+        <div class="plano-card plano-card--featured">
+          <div class="featured-badge">⭐ MAIS POPULAR</div>
+          <div class="plano-card__header">
+            <span class="plano-tag">SEMESTRAL</span>
+            <h3 class="plano-nome">Plano Elite</h3>
+            <div class="plano-preco">
+              <span class="plano-moeda">R$</span>
+              <span class="plano-valor">60</span>
+              <span class="plano-periodo">/mês</span>
+            </div>
+            <div class="economia-badge">💚 Economia de R$120 no período!</div>
+            <p class="plano-sub">6 meses de compromisso com você mesmo.</p>
+          </div>
+          <ul class="plano-features">
+            <li>✅ Acesso 24 horas</li>
+            <li>✅ Área de musculação completa</li>
+            <li>✅ Aulas coletivas inclusas</li>
+            <li>✅ Vestiário e armários</li>
+            <li>✅ Professores qualificados</li>
+            <li>✅ Sem taxa de matrícula</li>
+            <li>✅ <strong>Prioridade nas aulas coletivas</strong></li>
+            <li>✅ <strong>Consultoria de treino grátis</strong></li>
+          </ul>
+          <a href="https://wa.me/5500000000000?text=Quero%20o%20Plano%20Semestral%20de%20R%2460%2Fm%C3%AAs%20na%20Espa%C3%A7o%20Fit!" target="_blank" class="btn btn--plano btn--plano-featured">
+            QUERO ESSE PLANO
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.116 1.523 5.847L.057 23.6a.5.5 0 00.611.611l5.799-1.48A11.945 11.945 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22a9.95 9.95 0 01-5.084-1.395l-.364-.218-3.768.96.991-3.703-.239-.381A9.944 9.944 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <p class="planos__nota">* Pagamento via PIX, cartão ou dinheiro. Sem taxa de adesão. Consulte-nos para condições especiais.</p>
+    </div>
+  </section>
+
+  <!-- DEPOIMENTOS -->
+  <section class="depoimentos" id="depoimentos">
+    <div class="container">
+      <div class="section-header">
+        <span class="label">DEPOIMENTOS</span>
+        <h2 class="section-title">O QUE DIZEM <span class="green">NOSSOS ALUNOS</span></h2>
+      </div>
+
+      <div class="depo__grid">
+        <div class="depo-card">
+          <div class="depo-stars">★★★★★</div>
+          <p class="depo-text">"A Espaço Fit mudou minha rotina! Treinar às 23h depois do trabalho passou a ser possível. A estrutura é incrível e os professores são super atenciosos."</p>
+          <div class="depo-author">
+            <div class="depo-avatar">MC</div>
+            <div>
+              <strong>Maria Clara S.</strong>
+              <span>Aluna há 1 ano</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="depo-card depo-card--featured">
+          <div class="depo-stars">★★★★★</div>
+          <p class="depo-text">"Melhor academia que já fui! O plano semestral vale demais — economizei bastante e ainda tenho acesso a todas as aulas. A turma de spinning é sensacional!"</p>
+          <div class="depo-author">
+            <div class="depo-avatar">RS</div>
+            <div>
+              <strong>Rafael S.</strong>
+              <span>Aluno há 8 meses</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="depo-card">
+          <div class="depo-stars">★★★★★</div>
+          <p class="depo-text">"As aulas de Jump são incríveis! Perdi 8kg em 4 meses treinando aqui. Equipe motiva demais e o ambiente é muito limpo e organizado."</p>
+          <div class="depo-author">
+            <div class="depo-avatar">AF</div>
+            <div>
+              <strong>Ana Flávia M.</strong>
+              <span>Aluna há 4 meses</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="depo-card">
+          <div class="depo-stars">★★★★★</div>
+          <p class="depo-text">"Ser 24 horas faz toda a diferença! Trabalho no período noturno e finally encontrei uma academia que funciona pro meu horário. Recomendo demais!"</p>
+          <div class="depo-author">
+            <div class="depo-avatar">JP</div>
+            <div>
+              <strong>João Pedro L.</strong>
+              <span>Aluno há 6 meses</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="depo-card">
+          <div class="depo-stars">★★★★★</div>
+          <p class="depo-text">"Os professores de GAP e Ritmos são os melhores! Aulas muito bem elaboradas, todas as semanas tem algo diferente. Não consigo me imaginar em outra academia."</p>
+          <div class="depo-author">
+            <div class="depo-avatar">LB</div>
+            <div>
+              <strong>Larissa B.</strong>
+              <span>Aluna há 2 anos</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="depo-card">
+          <div class="depo-stars">★★★★★</div>
+          <p class="depo-text">"Fiz o plano semestral e não me arrependo! Preço justo, academia top. Musculação completa e as aulas coletivas deixam o treino muito mais divertido."</p>
+          <div class="depo-author">
+            <div class="depo-avatar">TM</div>
+            <div>
+              <strong>Thiago M.</strong>
+              <span>Aluno há 5 meses</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section class="cta-final">
+    <div class="cta-final__bg"></div>
+    <div class="container">
+      <div class="cta-final__content">
+        <h2 class="cta-final__title">PRONTO PARA <span class="green">COMEÇAR?</span></h2>
+        <p class="cta-final__sub">Não espere amanhã. Seu corpo agradece agora.</p>
+        <a href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20os%20planos%20da%20Espa%C3%A7o%20Fit!" target="_blank" class="btn btn--primary btn--xl">
+          FALE CONOSCO NO WHATSAPP
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.116 1.523 5.847L.057 23.6a.5.5 0 00.611.611l5.799-1.48A11.945 11.945 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22a9.95 9.95 0 01-5.084-1.395l-.364-.218-3.768.96.991-3.703-.239-.381A9.944 9.944 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+        </a>
+        <p class="cta-final__note">Resposta em menos de 5 minutos • Sem compromisso</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <span class="logo-text">ESPAÇO<span class="green">FIT</span></span>
+          <p>A academia que não para. 24 horas por dia, 7 dias por semana — para você que não tem desculpas.</p>
+          <div class="footer__social">
+            <a href="https://www.instagram.com/espacofitacademia1/" target="_blank" aria-label="Instagram">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            </a>
+            <a href="https://wa.me/5500000000000" target="_blank" aria-label="WhatsApp">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.116 1.523 5.847L.057 23.6a.5.5 0 00.611.611l5.799-1.48A11.945 11.945 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22a9.95 9.95 0 01-5.084-1.395l-.364-.218-3.768.96.991-3.703-.239-.381A9.944 9.944 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer__links">
+          <h4>Navegação</h4>
+          <ul>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#aulas">Aulas Coletivas</a></li>
+            <li><a href="#planos">Planos</a></li>
+            <li><a href="#depoimentos">Depoimentos</a></li>
+          </ul>
+        </div>
+        <div class="footer__contact">
+          <h4>Contato</h4>
+          <p>📍 Sua cidade</p>
+          <p>📱 <a href="https://wa.me/5500000000000">WhatsApp</a></p>
+          <p>📸 <a href="https://www.instagram.com/espacofitacademia1/" target="_blank">@espacofitacademia1</a></p>
+          <div class="footer__horario">
+            <p><strong>Seg–Sáb:</strong> 05:00 – 20:00 (aulas)</p>
+            <p><strong>Dom:</strong> 08:00 – 20:00 (aulas)</p>
+            <p class="green"><strong>Academia 24H!</strong></p>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© 2024 Espaço Fit Academia. Todos os direitos reservados.</p>
+        <p>Feito com 💚 para quem não tem desculpas.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WHATSAPP FLOATING -->
+  <a href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Tenho%20interesse%20na%20Espa%C3%A7o%20Fit!" target="_blank" class="wpp-float" id="wppFloat" aria-label="WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.116 1.523 5.847L.057 23.6a.5.5 0 00.611.611l5.799-1.48A11.945 11.945 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22a9.95 9.95 0 01-5.084-1.395l-.364-.218-3.768.96.991-3.703-.239-.381A9.944 9.944 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+    <span class="wpp-pulse"></span>
+  </a>
+
+  <script src="main.js"></script>
+</body>
+</html>
